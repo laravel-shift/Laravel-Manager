@@ -1,7 +1,18 @@
 {
     "name": "graham-campbell/manager",
     "description": "Manager Provides Some Manager Functionality For Laravel",
-    "keywords": ["laravel", "framework", "manager", "connector", "interface", "Manager", "Laravel Manager", "Laravel-Manager", "Graham Campbell", "GrahamCampbell"],
+    "keywords": [
+        "laravel",
+        "framework",
+        "manager",
+        "connector",
+        "interface",
+        "Manager",
+        "Laravel Manager",
+        "Laravel-Manager",
+        "Graham Campbell",
+        "GrahamCampbell"
+    ],
     "license": "MIT",
     "authors": [
         {
@@ -12,8 +23,8 @@
     ],
     "require": {
         "php": "^7.4.15 || ^8.0.2",
-        "illuminate/contracts": "^8.75 || ^9.0 || ^10.0 || ^11.0 || ^12.0",
-        "illuminate/support": "^8.75 || ^9.0 || ^10.0 || ^11.0 || ^12.0"
+        "illuminate/contracts": "^8.75 || ^9.0 || ^10.0 || ^11.0 || ^12.0 || ^13.0",
+        "illuminate/support": "^8.75 || ^9.0 || ^10.0 || ^11.0 || ^12.0 || ^13.0"
     },
     "require-dev": {
         "graham-campbell/analyzer": "^4.2.1 || ^5.0.0",
